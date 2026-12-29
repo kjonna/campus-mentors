@@ -1,0 +1,83 @@
+
+# Dependencies
+/node_modules/
+/.pnp
+/.pnp.*
+
+# Next.js build output
+/.next/
+/out/
+
+# Production output
+/build/
+/dist/
+
+# Testing and coverage
+/coverage/
+/.nyc_output/
+/playwright-report/
+/test-results/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime and package-manager files
+.DS_Store
+*.pem
+.vercel/
+.turbo/
+.eslintcache
+.stylelintcache
+.cache/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Supabase CLI local state
+**/supabase/.branches/
+**/supabase/.temp/
+**/supabase/.env
+**/supabase/.env.*
+!**/supabase/.env.example
+!**/supabase/.env.*.example
+
+# Supabase Edge Function secrets
+**/supabase/functions/.env
+**/supabase/functions/.env.*
+!**/supabase/functions/.env.example
+!**/supabase/functions/.env.*.example
+
+# Local database files and SQL artifacts
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.dump
+*.backup
+*.bak
+*.sql.gz
+*.sql.bz2
+*.sql.zip
+*.tmp.sql
+*.temp.sql
+
+# Editor and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.code-workspace
+Thumbs.db
+AGENTS.md
